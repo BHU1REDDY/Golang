@@ -1,0 +1,9 @@
+Types:
+-> case insensitive; almost
+-> variable type should be known in advance
+-> Everything is a Type
+String
+bool
+integer - uint. uint32,uint 64,int etc
+complex
+

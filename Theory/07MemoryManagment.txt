@@ -1,0 +1,10 @@
+->Go has an automatic garbage collector, meaning you don’t manually free memory (unlike in C/C++).
+
+new()                                       make()
+
+allocate memory but not             allocate memory and initialized
+initialized 
+
+you will get a memory address       you will get a memory address
+
+zeroed storage                      non-zeroed storage
